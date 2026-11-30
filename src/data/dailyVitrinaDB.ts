@@ -1938,6 +1938,66 @@ const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
       labelEs: 'Macro de barra adhesiva sin disolventes 21g',
     },
   ],
+  PE505: [
+    {
+      src: './daily/vitrina/PE505/hero_pack.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE505/hero_pack.jpg?v=20261130',
+      labelZh: '6色马卡龙荧光笔原装吸塑挂卡静物首图',
+      labelEn: 'MP* 6-Color Pastel Highlighters Original Blister Studio Hero',
+      labelEs: 'Blíster original MP* 6 marcadores pastel con cuerpo al detalle',
+    },
+    {
+      src: './daily/vitrina/PE505/model_ad.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE505/model_ad.jpg?v=20261130',
+      labelZh: '欧洲学生书桌自然光线重点标注实拍',
+      labelEn: 'European Student Study Desk Highlighting Lifestyle',
+      labelEs: 'Estudiante subrayando apuntes con marcadores pastel MP*',
+    },
+    {
+      src: './daily/vitrina/PE505/scene_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE505/scene_01.jpg?v=20261130',
+      labelZh: '西语学习计划本6色分科高亮桌面俯拍',
+      labelEn: 'Color-Coded Spanish Study Planner Desk Flat-Lay',
+      labelEs: 'Plan de estudio subrayado en 6 tonos pastel MP*',
+    },
+    {
+      src: './daily/vitrina/PE505/detail_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE505/detail_01.jpg?v=20261130',
+      labelZh: '2/5mm斜切笔尖粗细双线出墨微距特写',
+      labelEn: '2/5mm Chisel Nib Dual-Width Swatch Studio Macro',
+      labelEs: 'Macro punta biselada 2/5mm y trazos suaves pastel',
+    },
+  ],
+  PB301: [
+    {
+      src: './daily/vitrina/PB301/hero_pack.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PB301/hero_pack.jpg?v=20261130',
+      labelZh: 'Artix A4 160g横版双环素描本原装封面与内页首图',
+      labelEn: 'Artix* A4 160gsm Landscape Drawing Block Studio Hero',
+      labelEs: 'Block de dibujo Artix* A4 160g con espiral metálica',
+    },
+    {
+      src: './daily/vitrina/PB301/model_ad.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PB301/model_ad.jpg?v=20261130',
+      labelZh: '西班牙美术教室自然光彩铅植物写生实拍',
+      labelEn: 'Spanish Art Studio Botanical Colored-Pencil Sketching',
+      labelEs: 'Estudiante dibujando ilustración botánica en Artix* PB301',
+    },
+    {
+      src: './daily/vitrina/PB301/scene_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PB301/scene_01.jpg?v=20261130',
+      labelZh: '160g无酸厚画纸风景彩铅创作桌面俯拍',
+      labelEn: '160gsm Acid-Free Paper Landscape Artwork Flat-Lay',
+      labelEs: 'Composición de dibujo artístico sobre papel 160 gr/m²',
+    },
+    {
+      src: './daily/vitrina/PB301/detail_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PB301/detail_01.jpg?v=20261130',
+      labelZh: '左侧黑色双线圈装订与160g细腻纸纹上色微距',
+      labelEn: 'Black Twin-Wire Spiral & 160gsm Paper Grain Macro',
+      labelEs: 'Macro espiral doble negra y grano de papel 160 gr/m²',
+    },
+  ],
 };
 
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
