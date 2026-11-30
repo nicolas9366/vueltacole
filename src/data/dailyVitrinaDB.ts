@@ -2058,6 +2058,66 @@ const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
       labelEs: 'Macro de pigmento cremoso flúor rosa en bote de 15ml',
     },
   ],
+  'PE224-1': [
+    {
+      src: './daily/vitrina/PE224-1/hero_pack.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE224-1/hero_pack.jpg?v=20261130',
+      labelZh: '0.7mm按动中性笔黑蓝双支挂卡静物首图',
+      labelEn: 'MP* 0.7mm Retractable Gel Pen 2-Pack Blister Studio Hero',
+      labelEs: 'Blíster original MP* 2 bolígrafos gel 0.7mm azul y negro',
+    },
+    {
+      src: './daily/vitrina/PE224-1/model_ad.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE224-1/model_ad.jpg?v=20261130',
+      labelZh: '西班牙大学图书馆流畅书写实拍',
+      labelEn: 'Spanish University Library Smooth Gel Writing Lifestyle',
+      labelEs: 'Estudiante escribiendo apuntes en biblioteca con gel MP* 0.7mm',
+    },
+    {
+      src: './daily/vitrina/PE224-1/scene_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE224-1/scene_01.jpg?v=20261130',
+      labelZh: '黑蓝双色手写西语周计划桌面俯拍',
+      labelEn: 'Blue & Black Gel Ink Weekly Notes Desk Flat-Lay',
+      labelEs: 'Notas semanales escritas en azul y negro con MP* PE224-1',
+    },
+    {
+      src: './daily/vitrina/PE224-1/detail_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE224-1/detail_01.jpg?v=20261130',
+      labelZh: '防滑斜纹软胶护套与0.7mm顺滑笔尖出墨微距',
+      labelEn: 'Ribbed Easy-Grip & 0.7mm Skip-Free Gel Nib Macro',
+      labelEs: 'Macro grip ergonómico estriado y punta gel 0.7mm suave',
+    },
+  ],
+  'PE140A-12': [
+    {
+      src: './daily/vitrina/PE140A-12/hero_pack.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE140A-12/hero_pack.jpg?v=20261130',
+      labelZh: '12支装1.0mm按动蓝圆珠笔挂卡静物首图',
+      labelEn: 'MP* 1.0mm Retractable Blue Ballpoint 12-Pack Blister Hero',
+      labelEs: 'Blíster ahorro 12 bolígrafos azules retráctiles MP* 1.0mm',
+    },
+    {
+      src: './daily/vitrina/PE140A-12/model_ad.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE140A-12/model_ad.jpg?v=20261130',
+      labelZh: '现代办公桌日常会议记录实拍',
+      labelEn: 'Modern Spanish Office Desk Note-Taking Lifestyle',
+      labelEs: 'Uso diario en oficina con bolígrafo retráctil azul MP*',
+    },
+    {
+      src: './daily/vitrina/PE140A-12/scene_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE140A-12/scene_01.jpg?v=20261130',
+      labelZh: '办公清单本与多支蓝色圆珠笔桌面俯拍',
+      labelEn: 'Office Task List & Blue Ballpoint Pens Flat-Lay',
+      labelEs: 'Composición de escritorio con lista de tareas y pack 12 uds',
+    },
+    {
+      src: './daily/vitrina/PE140A-12/detail_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PE140A-12/detail_01.jpg?v=20261130',
+      labelZh: '1.0mm顺滑金属滚珠笔头与深蓝软胶握柄微距',
+      labelEn: '1.0mm Metal Ballpoint Tip & Soft Navy Grip Studio Macro',
+      labelEs: 'Macro punta metálica 1.0mm y agarre ergonómico azul marino',
+    },
+  ],
 };
 
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
