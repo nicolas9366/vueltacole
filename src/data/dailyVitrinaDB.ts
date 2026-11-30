@@ -1998,6 +1998,66 @@ const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
       labelEs: 'Macro espiral doble negra y grano de papel 160 gr/m²',
     },
   ],
+  'PP631-24': [
+    {
+      src: './daily/vitrina/PP631-24/hero_pack.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PP631-24/hero_pack.jpg?v=20261130',
+      labelZh: 'Artix 75ml黑色缎面丙烯管与6支展示盒静物首图',
+      labelEn: 'Artix* 75ml Black Satin Acrylic Tube & 6-Pack Display Studio Hero',
+      labelEs: 'Pintura acrílica negra Artix* 75ml y caja expositora 6 uds',
+    },
+    {
+      src: './daily/vitrina/PP631-24/model_ad.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PP631-24/model_ad.jpg?v=20261130',
+      labelZh: '欧洲画室自然光挤墨调色创作实拍',
+      labelEn: 'European Art Studio Palette Squeezing Lifestyle',
+      labelEs: 'Artista aplicando acrílico negro Artix* en paleta de madera',
+    },
+    {
+      src: './daily/vitrina/PP631-24/scene_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PP631-24/scene_01.jpg?v=20261130',
+      labelZh: '木质调色板浓黑试色与画笔桌面俯拍',
+      labelEn: 'Wooden Palette Satin-Black Swatches & Brushes Flat-Lay',
+      labelEs: 'Composición cenital de acrílico negro satinado y pinceles',
+    },
+    {
+      src: './daily/vitrina/PP631-24/detail_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PP631-24/detail_01.jpg?v=20261130',
+      labelZh: '掀盖挤出厚涂缎面黑膏体与高遮盖笔触微距',
+      labelEn: 'Satin-Black Impasto Swirl & High-Opacity Brushstroke Macro',
+      labelEs: 'Macro de textura densa y alta cobertura negro satinado 75ml',
+    },
+  ],
+  'PP162-02': [
+    {
+      src: './daily/vitrina/PP162-02/hero_pack.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PP162-02/hero_pack.jpg?v=20261130',
+      labelZh: 'MP 6色15ml荧光水粉连体罐与原装红盒首图',
+      labelEn: 'MP* 6-Color 15ml Fluorescent Tempera Strip & Retail Tray Hero',
+      labelEs: 'Témpera fluorescente MP* 6 colores 15ml con bandeja original',
+    },
+    {
+      src: './daily/vitrina/PP162-02/model_ad.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PP162-02/model_ad.jpg?v=20261130',
+      labelZh: '西班牙少儿美术课堂霓虹彩虹涂鸦实拍',
+      labelEn: 'Spanish Classroom Kids Neon Rainbow Painting Lifestyle',
+      labelEs: 'Niño pintando arcoíris fluorescente en aula escolar con MP*',
+    },
+    {
+      src: './daily/vitrina/PP162-02/scene_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PP162-02/scene_01.jpg?v=20261130',
+      labelZh: '6色荧光水粉全色系笔触试色桌面俯拍',
+      labelEn: '6-Color Fluorescent Tempera Brush Swatches Desk Flat-Lay',
+      labelEs: 'Muestrario cenital de los 6 tonos flúor de témpera MP*',
+    },
+    {
+      src: './daily/vitrina/PP162-02/detail_01.jpg?v=20261130',
+      downloadUrl: './daily/vitrina/PP162-02/detail_01.jpg?v=20261130',
+      labelZh: '高饱和奶油质感荧光粉蘸取微距特写',
+      labelEn: 'Creamy Neon Pink Tempera Pigment & Paintbrush Tip Macro',
+      labelEs: 'Macro de pigmento cremoso flúor rosa en bote de 15ml',
+    },
+  ],
 };
 
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
