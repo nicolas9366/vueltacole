@@ -2178,6 +2178,66 @@ const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
       labelEs: 'Macro de brillo perlado oro metalizado 75ml Artix* PP633-1',
     },
   ],
+  PE487: [
+    {
+      src: './daily/vitrina/PE487/hero_pack.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PE487/hero_pack.jpg?v=20261201',
+      labelZh: '3支装混色白板笔黑红蓝原装挂卡静物首图',
+      labelEn: 'MP* 3-Pack Assorted Whiteboard Markers Blister Studio Hero',
+      labelEs: 'Blíster ahorro MP* 3 marcadores de pizarra negro, rojo y azul',
+    },
+    {
+      src: './daily/vitrina/PE487/model_ad.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PE487/model_ad.jpg?v=20261201',
+      labelZh: '西班牙现代办公室白板周计划书写实拍',
+      labelEn: 'Modern Spanish Office Weekly Plan Whiteboard Writing',
+      labelEs: 'Reunión de oficina escribiendo Plan Semanal con MP* PE487',
+    },
+    {
+      src: './daily/vitrina/PE487/scene_01.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PE487/scene_01.jpg?v=20261201',
+      labelZh: '三色分项会议白板与笔槽整套陈列实拍',
+      labelEn: '3-Color Whiteboard Schedule & Aluminum Tray Setup',
+      labelEs: 'Pizarra magnética con horario en 3 colores y borrador',
+    },
+    {
+      src: './daily/vitrina/PE487/detail_01.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PE487/detail_01.jpg?v=20261201',
+      labelZh: '2/3mm圆头纤维笔尖鲜艳易擦出墨微距特写',
+      labelEn: '2/3mm Bullet Nib Vivid Dry-Erase Ink Swatch Macro',
+      labelEs: 'Macro punta redonda 2/3mm y trazos vivos borrables en seco',
+    },
+  ],
+  PA846: [
+    {
+      src: './daily/vitrina/PA846/hero_pack.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PA846/hero_pack.jpg?v=20261201',
+      labelZh: '双孔翻盖集屑卷笔刀薄荷蓝双色与挂卡首图',
+      labelEn: 'MP* Double-Hole Flip-Lid Sharpener Blister & Dual Colors Hero',
+      labelEs: 'Sacapuntas doble con tapa y depósito MP* PA846 en blíster',
+    },
+    {
+      src: './daily/vitrina/PA846/model_ad.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PA846/model_ad.jpg?v=20261201',
+      labelZh: '西班牙教室学生无碎屑削铅笔实拍',
+      labelEn: 'Spanish Classroom Mess-Free Pencil Sharpening Lifestyle',
+      labelEs: 'Estudiante afilando lápiz sin manchar gracias al depósito MP*',
+    },
+    {
+      src: './daily/vitrina/PA846/scene_01.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PA846/scene_01.jpg?v=20261201',
+      labelZh: '标准铅笔与粗杆彩铅双孔通用书桌俯拍',
+      labelEn: 'Standard & Jumbo Pencils Study Desk Flat-Lay',
+      labelEs: 'Escritorio escolar con lápices estándar, jumbo y PA846',
+    },
+    {
+      src: './daily/vitrina/PA846/detail_01.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PA846/detail_01.jpg?v=20261201',
+      labelZh: '双规格开孔与精密双钢刀片透明仓微距特写',
+      labelEn: 'Standard & Jumbo Holes & Precision Twin Steel Blades Macro',
+      labelEs: 'Macro doble orificio estándar/jumbo y cuchillas de acero',
+    },
+  ],
 };
 
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
