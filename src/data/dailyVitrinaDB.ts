@@ -2118,6 +2118,66 @@ const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
       labelEs: 'Macro punta metálica 1.0mm y agarre ergonómico azul marino',
     },
   ],
+  'PP162-05': [
+    {
+      src: './daily/vitrina/PP162-05/hero_pack.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PP162-05/hero_pack.jpg?v=20261201',
+      labelZh: 'MP 6色15ml马卡龙水粉连体罐与原装红盒首图',
+      labelEn: 'MP* 6-Color 15ml Pastel Tempera Strip & Retail Box Hero',
+      labelEs: 'Témpera pastel MP* 6 colores 15ml con caja expositora original',
+    },
+    {
+      src: './daily/vitrina/PP162-05/model_ad.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PP162-05/model_ad.jpg?v=20261201',
+      labelZh: '欧洲女孩阳光手工桌马卡龙云朵绘画实拍',
+      labelEn: 'Sunlit Kids Pastel Cloud & Flower Painting Lifestyle',
+      labelEs: 'Niña pintando nubes y flores en tonos pastel con témpera MP*',
+    },
+    {
+      src: './daily/vitrina/PP162-05/scene_01.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PP162-05/scene_01.jpg?v=20261201',
+      labelZh: '6色柔和马卡龙水粉试色笔触桌面俯拍',
+      labelEn: '6-Color Creamy Pastel Tempera Brush Swatches Flat-Lay',
+      labelEs: 'Muestrario cenital de los 6 tonos pastel cremosos MP*',
+    },
+    {
+      src: './daily/vitrina/PP162-05/detail_01.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PP162-05/detail_01.jpg?v=20261201',
+      labelZh: '细腻丝滑马卡龙樱花粉颜料膏体蘸取微距',
+      labelEn: 'Velvety Baby-Pink Pastel Tempera & Brush Tip Macro',
+      labelEs: 'Macro de pigmento pastel rosa cremoso en bote de 15ml',
+    },
+  ],
+  'PP633-1': [
+    {
+      src: './daily/vitrina/PP633-1/hero_pack.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PP633-1/hero_pack.jpg?v=20261201',
+      labelZh: 'Artix 75ml金属金色丙烯颜料管与6支展示盒首图',
+      labelEn: 'Artix* 75ml Metallic Gold Acrylic Tube & 6-Pack Display Hero',
+      labelEs: 'Pintura acrílica oro metalizado Artix* 75ml y caja 6 uds',
+    },
+    {
+      src: './daily/vitrina/PP633-1/model_ad.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PP633-1/model_ad.jpg?v=20261201',
+      labelZh: '西班牙画室艺术家挤取流金丙烯创作实拍',
+      labelEn: 'Spanish Art Studio Metallic Gold Botanical Painting Lifestyle',
+      labelEs: 'Artista aplicando acrílico oro metalizado Artix* en estudio',
+    },
+    {
+      src: './daily/vitrina/PP633-1/scene_01.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PP633-1/scene_01.jpg?v=20261201',
+      labelZh: '深蓝画布与木调色板璀璨金墨试色桌面俯拍',
+      labelEn: 'Dark Canvas & Wooden Palette Metallic Gold Swatches Flat-Lay',
+      labelEs: 'Composición cenital de trazos oro metalizado sobre lienzo',
+    },
+    {
+      src: './daily/vitrina/PP633-1/detail_01.jpg?v=20261201',
+      downloadUrl: './daily/vitrina/PP633-1/detail_01.jpg?v=20261201',
+      labelZh: '高闪珠光流金丙烯厚涂挤出与笔触微距特写',
+      labelEn: 'Pearlescent Metallic Gold Impasto & Bristle Brushstroke Macro',
+      labelEs: 'Macro de brillo perlado oro metalizado 75ml Artix* PP633-1',
+    },
+  ],
 };
 
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
