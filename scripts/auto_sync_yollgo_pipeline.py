@@ -71,30 +71,43 @@ async () => {
     return { error: 'NOT_LOGGED_IN' };
   }
 
-  // Filter leaf categories (the ones with subid containing the actual products)
-  const leafCats = categories.filter(c => c.subid);
+  // Filter leaf categories (compatible with Yollgo productV2 categoryId/parentId schema)
+  const parentIds = new Set(categories.map(c => c.parentId).filter(Boolean));
+  const leafCats = categories.filter(c => {
+    if (c.categoryId) return !parentIds.has(c.categoryId);
+    return Boolean(c.subid);
+  });
   const products = [];
   const seen = new Set();
 
   for (let i = 0; i < leafCats.length; i++) {
     const cat = leafCats[i];
-    const catName = cat.namecn || cat.namees || `分类_${cat.topid}`;
+    const catId = String(cat.categoryId || cat.subid || cat.topid || '');
+    const parentId = String(cat.parentId || cat.topid || '');
+    const catName = cat.namecn || cat.namees || `分类_${catId}`;
 
     const prodRes = await new Promise(r => {
       ps.products({
         load: false,
-        reload: true,
-        cacheextend: cat.category,
-        sessionextend: cat.category,
+        reload: false,
+        cacheextend: catId,
+        sessionextend: catId,
         data: {
           shopid: SHOP_ID,
-          topid: String(cat.topid || ''),
-          subid: String(cat.subid || '')
+          categoryId: catId,
+          parentId: parentId,
+          topid: parentId,
+          subid: catId
         },
         success: r,
         error: () => r({ lists: [] })
       });
     });
+
+    // Gentle human-like pacing to avoid triggering server rate limits
+    const baseDelay = 600 + Math.floor(Math.random() * 700);
+    const batchRest = (i > 0 && i % 20 === 0) ? (2500 + Math.floor(Math.random() * 2000)) : 0;
+    await new Promise(r => setTimeout(r, baseDelay + batchRest));
 
     for (const p of (prodRes.lists || [])) {
       const code = p.code || p.bianhao || p.id;
@@ -175,21 +188,45 @@ def extract_from_yollgo_browser(phone=None, password=None, headless=True):
         if "login" in page.url:
             print("⚠️ 检测到需要登录 Yollgo 账号...")
             if phone and password:
+                page.wait_for_timeout(1500)
+                # Switch country code to Spain (+34) if defaulted to Brazil (+55) or other
+                body_txt = page.inner_text("body") or ""
+                if "+34" not in body_txt:
+                    print("🇪🇸 正在将国家区号切换为 西班牙 (+34)...")
+                    try:
+                        page.locator("text=国家").first.click()
+                        page.wait_for_timeout(1200)
+                        es_opt = page.locator("text=西班牙").first
+                        es_opt.scroll_into_view_if_needed()
+                        es_opt.click()
+                        page.wait_for_timeout(1200)
+                    except Exception as ce:
+                        print(f"⚠️ 切换国家区号提示: {ce}")
+
                 print(f"🔑 正在自动填写账号 {phone} 登录...")
                 inputs = page.query_selector_all("input")
                 for inp in inputs:
-                    itype = inp.get_attribute("type")
-                    if itype == "number":
+                    if not inp.is_visible():
+                        continue
+                    itype = (inp.get_attribute("type") or "").lower()
+                    if itype in ("number", "tel", "text"):
                         inp.fill(phone)
                     elif itype == "password":
                         inp.fill(password)
-                
-                login_btn = page.query_selector("button:has-text('登录')")
+
+                login_btn = None
+                for btn in page.query_selector_all("button"):
+                    if btn.is_visible() and ("登录" in (btn.inner_text() or "") or "Login" in (btn.inner_text() or "")):
+                        login_btn = btn
+                        break
                 if login_btn:
                     login_btn.click()
-                    page.wait_for_timeout(4000)
+                    page.wait_for_timeout(5000)
                     page.goto(f"https://app.yollgo.com/#/home/category/{SHOP_ID}", timeout=30000)
-                    page.wait_for_timeout(3000)
+                    page.wait_for_timeout(3500)
+                if "login" in page.url:
+                    context.close()
+                    return {"error": "LOGIN_FAILED_STILL_ON_LOGIN_PAGE", "url": page.url}
             else:
                 context.close()
                 return {"error": "NEED_LOGIN", "url": page.url}
