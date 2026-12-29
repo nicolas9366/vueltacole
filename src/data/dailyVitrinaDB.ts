@@ -2485,6 +2485,36 @@ const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
       labelEs: 'Macro punta de gel fluida y goma borrable sin residuos PE216A',
     },
   ],
+  PG128: [
+    {
+      src: './daily/vitrina/PG128/hero_pack.jpg?v=20261229',
+      downloadUrl: './daily/vitrina/PG128/hero_pack.jpg?v=20261229',
+      labelZh: 'MP* 蛋形双孔卷笔刀+可替换橡皮擦吸塑挂卡与三色全貌首图',
+      labelEn: 'MP* Egg 2-in-1 Dual-Hole Sharpener & Refillable Eraser Blister + 3-Color Lineup Hero',
+      labelEs: 'Blíster MP* PG128 goma con sacapuntas Egg doble + recambio y gama de 3 colores',
+    },
+    {
+      src: './daily/vitrina/PG128/model_ad.jpg?v=20261229',
+      downloadUrl: './daily/vitrina/PG128/model_ad.jpg?v=20261229',
+      labelZh: '学生书桌开盖顺滑擦拭作业实拍场景',
+      labelEn: 'Student Desk Clean Erasing Action with Protective Dome Cap Removed',
+      labelEs: 'Estudiante borrando apuntes cómodamente con goma Egg PG128',
+    },
+    {
+      src: './daily/vitrina/PG128/scene_01.jpg?v=20261229',
+      downloadUrl: './daily/vitrina/PG128/scene_01.jpg?v=20261229',
+      labelZh: '蓝紫粉三款表情蛋形与替换橡皮擦桌面俯拍',
+      labelEn: 'Pastel Trio Cartoon Egg Sharpeners, Refill Eraser & Sketchbook Flat-Lay',
+      labelEs: 'Vista cenital de los 3 colores pastel Egg PG128, recambio y cuaderno',
+    },
+    {
+      src: './daily/vitrina/PG128/detail_01.jpg?v=20261229',
+      downloadUrl: './daily/vitrina/PG128/detail_01.jpg?v=20261229',
+      labelZh: '三段式拆解结构：卡通防尘盖、大圆头橡皮与标准/粗杆双孔刀片微距',
+      labelEn: '3-Part Modular Disassembly: Cartoon Cap, Dome Eraser & Standard/Jumbo Dual Blades Macro',
+      labelEs: 'Macro desmontaje 3 piezas: tapa con carita, goma recambiable y doble cuchilla',
+    },
+  ],
 };
 
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
