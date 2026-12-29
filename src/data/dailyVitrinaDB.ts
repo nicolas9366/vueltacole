@@ -1263,6 +1263,13 @@ const FLAGSHIP_ITEMS: Record<string, DailyVitrinaEntry> = {
         labelEn: 'Official studio product view',
         labelEs: 'Vista oficial de estudio',
       },
+      {
+        src: './daily/vitrina/PE439/detail_01.jpg?v=20261229',
+        downloadUrl: './daily/vitrina/PE439/detail_01.jpg?v=20261229',
+        labelZh: '2.0mm纤维笔头与黑卡纸/深色玻璃亮白覆盖微距特写',
+        labelEn: '2.0mm Bullet Nib & Opaque White Coverage on Black Cardstock & Glass Macro',
+        labelEs: 'Macro punta redonda 2.0mm y cobertura blanca opaca sobre cartulina negra y vidrio',
+      },
     ],
     videos: [
       {
@@ -2361,15 +2368,19 @@ const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
 };
 
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
+  const local4Grid = LOCAL_4GRID_OVERRIDES[raw.sku];
   if (FLAGSHIP_ITEMS[raw.sku]) {
-    return { ...FLAGSHIP_ITEMS[raw.sku], rank: raw.rank };
+    return {
+      ...FLAGSHIP_ITEMS[raw.sku],
+      rank: raw.rank,
+      ...(local4Grid ? { heroImage: local4Grid[0].src, images: local4Grid } : {}),
+    };
   }
   const catKey = detectCategory(raw.category || '', raw.subcat || '', raw.namees || '');
   const imgUrl = gdImg(raw.imgId);
   const imgDl = gdDl(raw.imgId);
   const vidEmbed = gdVid(raw.vidId);
   const vidDl = gdDl(raw.vidId);
-  const local4Grid = LOCAL_4GRID_OVERRIDES[raw.sku];
 
   return {
     id: raw.sku.toLowerCase(),
