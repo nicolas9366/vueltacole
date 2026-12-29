@@ -521,7 +521,8 @@ export const DailyVitrina: React.FC<DailyVitrinaProps> = ({ lang, onNavigateHome
             </div>
           </div>
 
-          {/* Cloud Video Streaming Players */}
+          {/* Cloud Video Streaming Players (hidden until upgraded from legacy FFmpeg slideshows to Veo/motion videos) */}
+          {false && item.videos.length > 0 && (
           <div className="bg-white rounded-3xl border-4 border-[#222] shadow-[6px_6px_0px_#222] p-6 md:p-8">
             <h3 className="text-xl font-black flex items-center gap-2 mb-5">
               <span>🎬</span>
@@ -564,6 +565,7 @@ export const DailyVitrina: React.FC<DailyVitrinaProps> = ({ lang, onNavigateHome
               })}
             </div>
           </div>
+          )}
 
           {/* One-Click Social Sharing Hub */}
           <div className="bg-white rounded-3xl border-4 border-[#222] shadow-[6px_6px_0px_#5c94fc] p-6 md:p-8">
