@@ -2515,6 +2515,36 @@ const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
       labelEs: 'Macro desmontaje 3 piezas: tapa con carita, goma recambiable y doble cuchilla',
     },
   ],
+  PE471: [
+    {
+      src: './daily/vitrina/PE471/hero_pack.jpg?v=20261229',
+      downloadUrl: './daily/vitrina/PE471/hero_pack.jpg?v=20261229',
+      labelZh: 'MP* 2.6mm 60°C耐水洗黑色布艺纺织笔吸塑挂卡与单品首图',
+      labelEn: 'MP* 2.6mm 60°C Wash-Resistant Black Textile Marker Blister & Pen Studio Hero',
+      labelEs: 'Blíster marcador textil negro MP* PE471 2.6mm resistente al lavado 60°C',
+    },
+    {
+      src: './daily/vitrina/PE471/model_ad.jpg?v=20261229',
+      downloadUrl: './daily/vitrina/PE471/model_ad.jpg?v=20261229',
+      labelZh: '开学季家长给校服棉质领标写名字不晕染实景',
+      labelEn: 'Back-to-School Parent Labeling Cotton School Uniform Name Tag Lifestyle',
+      labelEs: 'Marcando el nombre escolar en la etiqueta del polo de uniforme con PE471',
+    },
+    {
+      src: './daily/vitrina/PE471/scene_01.jpg?v=20261229',
+      downloadUrl: './daily/vitrina/PE471/scene_01.jpg?v=20261229',
+      labelZh: '手绘帆布托特包与纯棉T恤姓名标注桌面俯拍',
+      labelEn: 'Hand-Drawn Cotton Tote Bag & Kids T-Shirt Name Labeling Flat-Lay',
+      labelEs: 'Bolsa tote ilustrada a mano y camiseta escolar marcada con PE471',
+    },
+    {
+      src: './daily/vitrina/PE471/detail_01.jpg?v=20261229',
+      downloadUrl: './daily/vitrina/PE471/detail_01.jpg?v=20261229',
+      labelZh: '2.6mm纤维笔头棉布清晰落墨与水滴不晕染防水微距特写',
+      labelEn: '2.6mm Bullet Nib Crisp Cotton Ink & Water-Beading Washproof Macro',
+      labelEs: 'Macro punta 2.6mm sobre algodón y prueba de gotas resistentes al agua',
+    },
+  ],
 };
 
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
