@@ -19,18 +19,20 @@
 
 ---
 
-## 2. 交接给 Codex 的下一批待做队列（已按第零阶段原则去重）
+## 2. 后续队列（已按第零阶段原则去重）
+
+> 2026-12-30 · KY-OPS-01 复用五套素材，源代码已登记。生产进度待合并、重新构建及在线核对后更新。双语视频由 kyrmax.de/media/ 托管。协作记录见 [内容中心](https://github.com/nicolas9366/kyrmax-content-ops)。
 
 > **重要提醒**：开始前先 `git pull origin main`，阅读 `docs/production/flagship-sku-studio.md` 第零～第三阶段；切勿重复制作 `PP631-*`、`PA457-*`、`PE140*`、`PE224*`、`PE240*`、`PE486*`、`PN300`/`PN331`、`PN165*` 等同系列变体或日常纸品耗材。
 
 | 优先级 | 排名 | SKU | 产品名称 | 包规 / 箱规 | 备注 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **试做 #1** | #65 | `PP053` | 液体硅胶 100ml (`PEGAMENTO DE SILICONA LÍQUIDA 100 ml`) | 12 / 144 | Nico 指定可优先交给 Codex 试做一版 |
-| **试做 #2** | #95 | `PE025N` | 黑色科学函数计算器 (`CALCULADORA CIENTÍFICA NEGRO`) | 10 / 80 | 高客单价、强专业质感 |
-| 备选 | #68 | `PP851` | 12色经典水彩笔 (`ROTULADORES CLÁSICOS 12 Uds.`) | 12 / 144 | 色彩冲击力强 |
-| 备选 | #75 | `PP231` | 专业圆头画笔 3支装 (`PINCEL REDONDO PROFESIONAL 3 Uds.`) | 12 / 288 | Artix 美术配套 |
+| 已登记 · 待上线验收 | #65 | `PP053` | 液体硅胶 100ml (`PEGAMENTO DE SILICONA LÍQUIDA 100 ml`) | 12 / 144 | 复用原片与方图，不重复生成 |
+| 已登记 · 待上线验收 | #95 | `PE025N` | 黑色科学函数计算器 (`CALCULADORA CIENTÍFICA NEGRO`) | 10 / 80 | 复用原片与方图，不重复生成 |
+| 已登记 · 待上线验收 | #68 | `PP851` | 12色经典水彩笔 (`ROTULADORES CLÁSICOS 12 Uds.`) | 12 / 144 | 复用原片与方图，不重复生成 |
+| 已登记 · 待上线验收 | #75 | `PP231` | 专业圆头画笔 3支装 (`PINCEL REDONDO PROFESIONAL 3 Uds.`) | 12 / 288 | 复用原片与方图，不重复生成 |
 | 备选 | #88 | `PP930` | 12色儿童塑料蜡笔 (`CERA PLÁSTICA KIDS 12 Uds.`) | 12 / 144 | 开学刚需 |
-| 备选 | #96 | `PB650` | 精装 A5 商务记事本 (`CUADERNO DE NOTAS TAPA FORRADA NEGRO A5`) | 6 / 48 | CERVANTES 精品线 |
+| 已登记 · 待上线验收 | #96 | `PB650` | 精装 A5 商务记事本 (`CUADERNO DE NOTAS TAPA FORRADA NEGRO A5`) | 6 / 48 | 复用原片与方图，不重复生成 |
 | 备选 | #61 | `PA144` | 塑料套尺 4件套 (`REGLAS DE DIBUJO 4 PIEZAS`) | 12 / 144 | 几何测量套装 |
 | 备选 | #86 | `PE135` | 0.7mm 自动铅笔+笔芯 (`PORTAMINAS AGARRE FÁCIL 0.7 mm`) | 12 / 288 | 书写套装 |
 

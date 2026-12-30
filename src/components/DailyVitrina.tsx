@@ -521,6 +521,13 @@ export const DailyVitrina: React.FC<DailyVitrinaProps> = ({ lang, onNavigateHome
             </div>
           </div>
 
+          {['PP053','PE025N','PP231','PP851','PB650'].includes(item.sku) && (
+            <a className="block rounded-2xl bg-slate-900 p-4 text-center font-bold text-white" target="_blank" rel="noopener noreferrer"
+              href={`https://kyrmax.de/media/${lang === 'zh' ? '' : '?lang=es'}#${item.sku.toLowerCase()}`}>
+              {lang === 'zh' ? '看中西双语短片 · 下载与分享 ↗' : lang === 'en' ? 'Watch, download & share (ES / ZH) ↗' : 'Ver, descargar y compartir el vídeo ↗'}
+            </a>
+          )}
+
           {/* Cloud Video Streaming Players (hidden until upgraded from legacy FFmpeg slideshows to Veo/motion videos) */}
           {false && item.videos.length > 0 && (
           <div className="bg-white rounded-3xl border-4 border-[#222] shadow-[6px_6px_0px_#222] p-6 md:p-8">
