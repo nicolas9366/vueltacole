@@ -1705,6 +1705,56 @@ const FLAGSHIP_ITEMS: Record<string, DailyVitrinaEntry> = {
 };
 
 const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
+  PP053: [
+    { src: './daily/vitrina/PP053/hero_pack.jpg?v=20261230', downloadUrl: './daily/vitrina/PP053/hero_pack.jpg?v=20261230',
+      labelZh: 'PP053 · 液体硅胶 · 商品主图', labelEn: 'PP053 · Liquid silicone glue · Product', labelEs: 'PP053 · Silicona líquida · Producto' },
+    { src: './daily/vitrina/PP053/model_ad.jpg?v=20261230', downloadUrl: './daily/vitrina/PP053/model_ad.jpg?v=20261230',
+      labelZh: 'PP053 · 液体硅胶 · 使用场景示意', labelEn: 'PP053 · Liquid silicone glue · Illustrative use', labelEs: 'PP053 · Silicona líquida · Escena ilustrativa' },
+    { src: './daily/vitrina/PP053/scene_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PP053/scene_01.jpg?v=20261230',
+      labelZh: 'PP053 · 液体硅胶 · 场景图示意', labelEn: 'PP053 · Liquid silicone glue · Creative illustration', labelEs: 'PP053 · Silicona líquida · Escena creativa' },
+    { src: './daily/vitrina/PP053/detail_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PP053/detail_01.jpg?v=20261230',
+      labelZh: 'PP053 · 液体硅胶 · 细节示意', labelEn: 'PP053 · Liquid silicone glue · Detail view', labelEs: 'PP053 · Silicona líquida · Detalle ilustrativo' },
+  ],
+  PE025N: [
+    { src: './daily/vitrina/PE025N/hero_pack.jpg?v=20261230', downloadUrl: './daily/vitrina/PE025N/hero_pack.jpg?v=20261230',
+      labelZh: 'PE025N · 科学函数计算器 · 商品主图', labelEn: 'PE025N · Scientific calculator · Product', labelEs: 'PE025N · Calculadora científica · Producto' },
+    { src: './daily/vitrina/PE025N/model_ad.jpg?v=20261230', downloadUrl: './daily/vitrina/PE025N/model_ad.jpg?v=20261230',
+      labelZh: 'PE025N · 科学函数计算器 · 使用场景示意', labelEn: 'PE025N · Scientific calculator · Illustrative use', labelEs: 'PE025N · Calculadora científica · Escena ilustrativa' },
+    { src: './daily/vitrina/PE025N/scene_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PE025N/scene_01.jpg?v=20261230',
+      labelZh: 'PE025N · 科学函数计算器 · 场景图示意', labelEn: 'PE025N · Scientific calculator · Creative illustration', labelEs: 'PE025N · Calculadora científica · Escena creativa' },
+    { src: './daily/vitrina/PE025N/detail_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PE025N/detail_01.jpg?v=20261230',
+      labelZh: 'PE025N · 科学函数计算器 · 细节示意', labelEn: 'PE025N · Scientific calculator · Detail view', labelEs: 'PE025N · Calculadora científica · Detalle ilustrativo' },
+  ],
+  PP231: [
+    { src: './daily/vitrina/PP231/hero_pack.jpg?v=20261230', downloadUrl: './daily/vitrina/PP231/hero_pack.jpg?v=20261230',
+      labelZh: 'PP231 · 三支装画笔 · 商品主图', labelEn: 'PP231 · Brush set · Product', labelEs: 'PP231 · Juego de pinceles · Producto' },
+    { src: './daily/vitrina/PP231/model_ad.jpg?v=20261230', downloadUrl: './daily/vitrina/PP231/model_ad.jpg?v=20261230',
+      labelZh: 'PP231 · 三支装画笔 · 使用场景示意', labelEn: 'PP231 · Brush set · Illustrative use', labelEs: 'PP231 · Juego de pinceles · Escena ilustrativa' },
+    { src: './daily/vitrina/PP231/scene_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PP231/scene_01.jpg?v=20261230',
+      labelZh: 'PP231 · 三支装画笔 · 场景图示意', labelEn: 'PP231 · Brush set · Creative illustration', labelEs: 'PP231 · Juego de pinceles · Escena creativa' },
+    { src: './daily/vitrina/PP231/detail_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PP231/detail_01.jpg?v=20261230',
+      labelZh: 'PP231 · 三支装画笔 · 细节示意', labelEn: 'PP231 · Brush set · Detail view', labelEs: 'PP231 · Juego de pinceles · Detalle ilustrativo' },
+  ],
+  PP851: [
+    { src: './daily/vitrina/PP851/hero_pack.jpg?v=20261230', downloadUrl: './daily/vitrina/PP851/hero_pack.jpg?v=20261230',
+      labelZh: 'PP851 · 12 色水彩笔 · 商品主图', labelEn: 'PP851 · 12 markers · Product', labelEs: 'PP851 · 12 rotuladores · Producto' },
+    { src: './daily/vitrina/PP851/model_ad.jpg?v=20261230', downloadUrl: './daily/vitrina/PP851/model_ad.jpg?v=20261230',
+      labelZh: 'PP851 · 12 色水彩笔 · 使用场景示意', labelEn: 'PP851 · 12 markers · Illustrative use', labelEs: 'PP851 · 12 rotuladores · Escena ilustrativa' },
+    { src: './daily/vitrina/PP851/scene_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PP851/scene_01.jpg?v=20261230',
+      labelZh: 'PP851 · 12 色水彩笔 · 场景图示意', labelEn: 'PP851 · 12 markers · Creative illustration', labelEs: 'PP851 · 12 rotuladores · Escena creativa' },
+    { src: './daily/vitrina/PP851/detail_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PP851/detail_01.jpg?v=20261230',
+      labelZh: 'PP851 · 12 色水彩笔 · 细节示意', labelEn: 'PP851 · 12 markers · Detail view', labelEs: 'PP851 · 12 rotuladores · Detalle ilustrativo' },
+  ],
+  PB650: [
+    { src: './daily/vitrina/PB650/hero_pack.jpg?v=20261230', downloadUrl: './daily/vitrina/PB650/hero_pack.jpg?v=20261230',
+      labelZh: 'PB650 · A5 记事本 · 商品主图', labelEn: 'PB650 · A5 notebook · Product', labelEs: 'PB650 · Cuaderno A5 · Producto' },
+    { src: './daily/vitrina/PB650/model_ad.jpg?v=20261230', downloadUrl: './daily/vitrina/PB650/model_ad.jpg?v=20261230',
+      labelZh: 'PB650 · A5 记事本 · 使用场景示意', labelEn: 'PB650 · A5 notebook · Illustrative use', labelEs: 'PB650 · Cuaderno A5 · Escena ilustrativa' },
+    { src: './daily/vitrina/PB650/scene_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PB650/scene_01.jpg?v=20261230',
+      labelZh: 'PB650 · A5 记事本 · 场景图示意', labelEn: 'PB650 · A5 notebook · Creative illustration', labelEs: 'PB650 · Cuaderno A5 · Escena creativa' },
+    { src: './daily/vitrina/PB650/detail_01.jpg?v=20261230', downloadUrl: './daily/vitrina/PB650/detail_01.jpg?v=20261230',
+      labelZh: 'PB650 · A5 记事本 · 细节示意', labelEn: 'PB650 · A5 notebook · Detail view', labelEs: 'PB650 · Cuaderno A5 · Detalle ilustrativo' },
+  ],
   'PN221-01': [
     {
       src: './daily/vitrina/PN221-01/hero_pack.jpg?v=20261120',
