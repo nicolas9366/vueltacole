@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>北京地接 · 智能接单（样品）</title>
+<style>
+:root{--blue:#002D6B;--blue2:#0C1D67;--orange:#FF7A1A;--bg:#F4F6FB;--card:#fff;--ink:#16233B;--mut:#6B7890;--line:#E3E9F4;--ok:#0E9F6E;--warn:#D64545}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"PingFang SC","Microsoft YaHei",Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:150px}
+header{background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff;padding:22px 18px 18px;border-radius:0 0 22px 22px}
+header .tag{display:inline-block;background:var(--orange);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-bottom:10px}
+header h1{font-size:24px;line-height:1.25}
+header p{opacity:.85;font-size:13px;margin-top:6px;line-height:1.6}
+.wrap{max-width:680px;margin:0 auto;padding:14px}
+.promo{background:#FFF3E8;border:1px solid #FFD9B8;border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.6;margin-bottom:12px}
+.promo b{color:#C2520A}
+.switch{display:flex;background:#E8EEF8;border-radius:12px;padding:4px;margin-bottom:14px}
+.switch button{flex:1;border:0;background:transparent;padding:10px;font-size:15px;font-weight:700;color:var(--mut);border-radius:9px;cursor:pointer}
+.switch button.on{background:#fff;color:var(--blue);box-shadow:0 2px 8px rgba(0,45,107,.12)}
+.note{font-size:12px;color:var(--mut);line-height:1.6;margin:-6px 2px 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}
+.card.sel{border-color:var(--orange);box-shadow:0 4px 16px rgba(255,122,26,.14)}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.name{font-size:16px;font-weight:800;line-height:1.4}
+.desc{font-size:13px;color:var(--mut);line-height:1.6;margin-top:4px}
+.price{text-align:right;white-space:nowrap}
+.price .p{font-size:19px;font-weight:900;color:var(--blue)}
+.price .u{font-size:12px;color:var(--mut)}
+.price .was{font-size:12px;color:var(--mut);text-decoration:line-through}
+.ctl{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+.step{display:flex;align-items:center;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.step button{width:36px;height:36px;border:0;background:#F0F4FB;font-size:18px;font-weight:800;color:var(--blue);cursor:pointer}
+.step span{min-width:38px;text-align:center;font-weight:800}
+.unit{font-size:13px;color:var(--mut)}
+select,input[type=date],input[type=text],input[type=tel]{border:1px solid var(--line);border-radius:10px;padding:9px 10px;font-size:14px;background:#fff;color:var(--ink)}
+label{font-size:13px;color:var(--mut)}
+h2{font-size:16px;margin:20px 2px 10px;color:var(--blue)}
+.form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:10px}
+.form label{display:grid;gap:5px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(0,45,107,.08)}
+.bar .in{max-width:680px;margin:0 auto}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.total b{font-size:24px;color:var(--blue)}
+.total span{font-size:13px;color:var(--mut)}
+#msg{font-size:13px;color:var(--warn);line-height:1.5;min-height:0;margin-bottom:6px}
+#msg.ok{color:var(--ok)}
+.go{width:100%;border:0;background:var(--orange);color:#fff;font-size:17px;font-weight:900;padding:14px;border-radius:13px;cursor:pointer}
+.go:active{transform:scale(.99)}
+#out{display:none;width:100%;margin-top:10px;border:1px dashed #B9C8E4;border-radius:12px;padding:12px;font-size:13px;line-height:1.7;white-space:pre-wrap;background:#F8FAFF}
+.foot{font-size:12px;color:var(--mut);text-align:center;line-height:1.8;margin-top:16px}
+.badge{display:inline-block;background:#EAF7F1;color:var(--ok);font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;margin-left:6px;vertical-align:2px}
+.badge.hot{background:#FFE9E9;color:var(--warn)}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">样品 · 仅供参考</span>
+  <h1>北京地接 · 智能接单</h1>
+  <p>选产品、选日期、填人数，自动算总价，一键生成下单文本，复制发微信即可。<br>接单微信：<b>jademan1688</b></p>
+</header>
+<div class="wrap">
+  <div class="promo"><b>今日主推：</b>升旗三重 VIP 尊享——必保第一排，含导游带入讲解 + 1对1专车接驳。群红包可抵扣，下单时备注红包金额。</div>
+
+  <div class="switch">
+    <button id="btnTrade" class="on" onclick="setMode('trade')">同行版（结算价）</button>
+    <button id="btnRetail" onclick="setMode('retail')">零售版（建议售价）</button>
+  </div>
+  <p class="note" id="modeNote">同行版只在同行群内传阅，请勿转发散客。正式上线时两个版本是两个独立链接，互不可见；样品里放在一起方便对比。</p>
+
+  <div id="list"></div>
+
+  <h2>私聊咨询（不公开报价）</h2>
+  <div id="consult"></div>
+
+  <h2>下单信息</h2>
+  <div class="form">
+    <label>出行日期 <input type="date" id="date"></label>
+    <label>联系人 <input type="text" id="cname" placeholder="姓名 / 旅行社名"></label>
+    <label>手机号 <input type="tel" id="cphone" placeholder="方便接驳司机联系"></label>
+    <label>酒店 / 集合地点 <input type="text" id="chotel" placeholder="订了接驳车或酒店的填这里"></label>
+    <label>备注 <input type="text" id="cremark" placeholder="红包抵扣、特殊需求等"></label>
+  </div>
+
+  <p class="foot">价格以确认回复为准 · 酒店房型淡旺季浮动<br>样品页由 KYRMAX 协助制作，未正式上线</p>
+</div>
+
+<div class="bar"><div class="in">
+  <div id="msg"></div>
+  <div class="total"><span id="count">已选 0 项</span><b id="total">¥0</b></div>
+  <button class="go" onclick="gen()">生成下单文本</button>
+  <div id="out"></div>
+</div></div>
+
+<script>
+var mode='trade';
+var P=[
+ {id:'flag',n:'① 升旗',d:'含导游带入 + 现场讲解',trade:20,retail:null,u:'人'},
+ {id:'car',n:'② 升旗接驳车',d:'1对1专车不拼单，酒店上门直达集合点。3人起，须搭配①升旗，按酒店远近浮动',trade:25,retail:null,u:'人',range:true},
+ {id:'vip',n:'③ 升旗三重 VIP 尊享',d:'必保第一排！含①导游带入讲解 + ②1对1专车接驳',trade:160,retail:298,u:'人',hot:true},
+ {id:'deyun',n:'⑤ 德云社广德楼',d:'每日两场 14:00 / 19:30，提前1天预订',trade:110,retail:150,u:'张',session:true},
+ {id:'guobo',n:'⑥ 国博3小时大师精讲',d:'含耳麦',trade:80,retail:150,u:'人'},
+ {id:'usj',n:'⑧ 环球影城1对1私人管家',d:'一单最多8人',trade:600,retail:1000,u:'单',people:true},
+ {id:'siheyuan',n:'⑨ 前门四合院四星民宿',d:'可接外宾，房型多样，淡旺季浮动',trade:450,retail:650,u:'间·晚'},
+ {id:'nuolan',n:'⑩ 建国饭店 / 诺岚酒店（环球影城店）',d:'国际五星一手资源，豪华大床房含早餐',trade:600,retail:737,u:'间·晚'},
+ {id:'guomao',n:'⑪ 国贸建国饭店',d:'一单一询价，下单文本里备注需求',trade:null,retail:null,u:'询价'}
+];
+var C=[
+ {id:'c1',n:'④ 考导游证保过（明年）',d:'私聊咨询'},
+ {id:'c2',n:'⑦ 国博代抢 · 清北入校 · 故宫精讲',d:'私聊咨询'},
+ {id:'c3',n:'京牌指标出租（油 + 电各一个）',d:'私聊咨询'}
+];
+var qty={},extra={};
+P.forEach(function(p){qty[p.id]=0});
+C.forEach(function(c){qty[c.id]=0});
+
+function price(p){return mode==='trade'?p.trade:p.retail}
+function render(){
+  var h='';
+  P.forEach(function(p){
+    var pr=price(p);
+    var priceHtml = pr===null
+      ? '<div class="p" style="font-size:15px">私聊询价</div>'
+      : '<div class="p">¥'+pr+(p.range?'–30':'')+'</div><div class="u">元 / '+p.u+'</div>'
+        + (mode==='retail'&&p.trade?'<div class="was"></div>':'');
+    h+='<div class="card'+(qty[p.id]>0?' sel':'')+'"><div class="row"><div>'
+      +'<div class="name">'+p.n+(p.hot?'<span class="badge hot">主推</span>':'')+'</div>'
+      +'<div class="desc">'+p.d+'</div></div>'
+      +'<div class="price">'+priceHtml+'</div></div>'
+      +'<div class="ctl"><div class="step"><button onclick="chg(\''+p.id+'\',-1)">−</button><span>'+qty[p.id]+'</span><button onclick="chg(\''+p.id+'\',1)">+</button></div>'
+      +'<span class="unit">'+p.u+'</span>';
+    if(p.range&&qty[p.id]>0){
+      h+='<label>酒店距离 <select onchange="extra.carDist=this.value;calc()"><option value="25">近（¥25/人）</option><option value="30"'+(extra.carDist==='30'?' selected':'')+'>远（¥30/人）</option></select></label>';
+    }
+    if(p.session&&qty[p.id]>0){
+      h+='<label>场次 <select onchange="extra.session=this.value"><option>14:00</option><option'+(extra.session==='19:30'?' selected':'')+'>19:30</option></select></label>';
+    }
+    if(p.people&&qty[p.id]>0){
+      h+='<label>同行人数 <select onchange="extra.usjPeople=this.value;calc()">'
+        +[1,2,3,4,5,6,7,8,9].map(function(n){return '<option'+(String(n)===String(extra.usjPeople||2)?' selected':'')+'>'+n+'</option>'}).join('')
+        +'</select> 人</label>';
+    }
+    h+='</div></div>';
+  });
+  document.getElementById('list').innerHTML=h;
+  var c='';
+  C.forEach(function(x){
+    c+='<div class="card'+(qty[x.id]>0?' sel':'')+'"><div class="row"><div><div class="name">'+x.n+'</div><div class="desc">'+x.d+'</div></div></div>'
+      +'<div class="ctl"><div class="step"><button onclick="chg(\''+x.id+'\',-1)">−</button><span>'+qty[x.id]+'</span><button onclick="chg(\''+x.id+'\',1)">+</button></div><span class="unit">咨询意向</span></div></div>';
+  });
+  document.getElementById('consult').innerHTML=c;
+  calc();
+}
+function chg(id,d){qty[id]=Math.max(0,(qty[id]||0)+d);render()}
+function setMode(m){
+  mode=m;
+  document.getElementById('btnTrade').className=m==='trade'?'on':'';
+  document.getElementById('btnRetail').className=m==='retail'?'on':'';
+  document.getElementById('modeNote').textContent = m==='trade'
+    ? '同行版只在同行群内传阅，请勿转发散客。正式上线时两个版本是两个独立链接，互不可见；样品里放在一起方便对比。'
+    : '零售版只显示建议售价，可转发散客和朋友圈。未标建议售价的项目显示私聊询价，不暴露结算价。';
+  render();
+}
+function validate(){
+  var errs=[];
+  if(qty.car>0&&qty.flag===0&&qty.vip===0)errs.push('接驳车须搭配①升旗一起下单');
+  if(qty.car>0&&qty.car<3)errs.push('接驳车3人起订');
+  if(qty.usj>0&&(extra.usjPeople||2)>8*qty.usj)errs.push('环球管家一单最多8人，人数超了请加单');
+  var dv=document.getElementById('date').value;
+  if(qty.deyun>0&&dv){
+    var t=new Date();t.setHours(0,0,0,0);
+    var d=new Date(dv+'T00:00:00');
+    if((d-t)/86400000<1)errs.push('德云社须提前1天预订，请改日期');
+  }
+  return errs;
+}
+function total(){
+  var s=0,n=0;
+  P.forEach(function(p){
+    if(!qty[p.id])return;
+    n++;
+    var pr=price(p);
+    if(pr===null)return;
+    if(p.id==='car'&&mode==='trade')pr=parseInt(extra.carDist||25,10);
+    s+=pr*qty[p.id];
+  });
+  C.forEach(function(c){if(qty[c.id])n++});
+  return {s:s,n:n};
+}
+function calc(){
+  var t=total(),errs=validate();
+  document.getElementById('count').textContent='已选 '+t.n+' 项'+(mode==='trade'?'（同行结算价）':'（建议售价）');
+  document.getElementById('total').textContent='¥'+t.s.toLocaleString();
+  var m=document.getElementById('msg');
+  m.className=errs.length?'':'ok';
+  m.textContent=errs.join('；');
+}
+function gen(){
+  var t=total(),errs=validate();
+  var out=document.getElementById('out');
+  if(t.n===0){alert('先选至少一项产品');return}
+  if(errs.length){alert(errs.join('\n'));return}
+  var dv=document.getElementById('date').value;
+  if(!dv){alert('请选择出行日期');return}
+  var lines=['【北京地接下单】'+(mode==='trade'?'（同行版）':'（零售版）'),'日期：'+dv];
+  P.forEach(function(p){
+    if(!qty[p.id])return;
+    var pr=price(p),line=p.n+' × '+qty[p.id]+p.u;
+    if(p.id==='car'&&mode==='trade')pr=parseInt(extra.carDist||25,10);
+    if(p.session)line+='（'+(extra.session||'14:00')+'场）';
+    if(p.people)line+='（同行'+(extra.usjPeople||2)+'人）';
+    line+= pr===null?'：询价':'：¥'+(pr*qty[p.id]);
+    lines.push(line);
+  });
+  C.forEach(function(c){if(qty[c.id])lines.push(c.n+'：咨询')});
+  lines.push('合计：¥'+t.s.toLocaleString()+'（以确认回复为准）');
+  var nm=document.getElementById('cname').value,ph=document.getElementById('cphone').value,
+      ht=document.getElementById('chotel').value,rm=document.getElementById('cremark').value;
+  if(nm)lines.push('联系人：'+nm);
+  if(ph)lines.push('手机：'+ph);
+  if(ht)lines.push('酒店/集合点：'+ht);
+  if(rm)lines.push('备注：'+rm);
+  var txt=lines.join('\n');
+  out.style.display='block';
+  out.textContent=txt;
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(function(){
+      document.getElementById('msg').className='ok';
+      document.getElementById('msg').textContent='已复制，粘贴发微信 jademan1688 即可';
+    },function(){});
+  }
+  out.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.getElementById('date').addEventListener('change',calc);
+render();
+</script>
+</body>
+</html>
