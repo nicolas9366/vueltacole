@@ -2545,7 +2545,139 @@ const LOCAL_4GRID_OVERRIDES: Record<string, DailyVitrinaImage[]> = {
       labelEs: 'Macro punta 2.6mm sobre algodón y prueba de gotas resistentes al agua',
     },
   ],
+  PB322: [
+    {
+      src: './daily/vitrina/PB322/hero_pack.jpg?v=20261231',
+      downloadUrl: './daily/vitrina/PB322/hero_pack.jpg?v=20261231',
+      labelZh: 'Artix* 330x230mm 130g 有框双环美术画本原版封面首图',
+      labelEn: 'Artix* 330x230mm 130gsm Framed Spiral Drawing Block Cover Hero',
+      labelEs: 'Block de dibujo Artix* PB322 33x23cm 130g con recuadro y espiral',
+    },
+    {
+      src: './daily/vitrina/PB322/model_ad.jpg?v=20261231',
+      downloadUrl: './daily/vitrina/PB322/model_ad.jpg?v=20261231',
+      labelZh: '塞维利亚黄金时刻庭院实景与画本建筑速写呼应大片',
+      labelEn: 'Seville Golden-Hour Courtyard Architectural Sketch Lifestyle',
+      labelEs: 'Boceto arquitectónico de Sevilla sobre el block Artix* PB322',
+    },
+    {
+      src: './daily/vitrina/PB322/scene_01.jpg?v=20261231',
+      downloadUrl: './daily/vitrina/PB322/scene_01.jpg?v=20261231',
+      labelZh: '有框画纸塞维利亚拱门手绘俯拍与文具搭配',
+      labelEn: 'Framed Seville Archway Sketch Overhead Desk Flat-Lay',
+      labelEs: 'Vista cenital de lámina con recuadro PB322 y dibujo arquitectónico',
+    },
+    {
+      src: './daily/vitrina/PB322/detail_01.jpg?v=20261231',
+      downloadUrl: './daily/vitrina/PB322/detail_01.jpg?v=20261231',
+      labelZh: '130g 无酸画纸细腻纸纹与印刷边框线微距特写',
+      labelEn: '130gsm Acid-Free Paper Grain & Printed Technical Margin Macro',
+      labelEs: 'Macro textura papel 130g libre de ácido y línea de recuadro',
+    },
+  ],
+  PT103: [
+    {
+      src: './daily/vitrina/PT103/hero_pack.jpg?v=20261231',
+      downloadUrl: './daily/vitrina/PT103/hero_pack.jpg?v=20261231',
+      labelZh: 'MP* 13cm 圆头安全儿童剪刀吸塑挂卡与四色全貌首图',
+      labelEn: 'MP* 13cm Blunt-Tip School Safety Scissors Blister & 4-Color Hero',
+      labelEs: 'Blíster tijera escolar punta roma MP* PT103 13cm y 4 colores',
+    },
+    {
+      src: './daily/vitrina/PT103/model_ad.jpg?v=20261231',
+      downloadUrl: './daily/vitrina/PT103/model_ad.jpg?v=20261231',
+      labelZh: '地中海阳光露台立体灯塔剪纸手作与四色安全剪实景',
+      labelEn: 'Mediterranean Paper-Cut Lighthouse Diorama & Safety Scissors Lifestyle',
+      labelEs: 'Maqueta de faro recortada con tijeras escolares de seguridad PT103',
+    },
+    {
+      src: './daily/vitrina/PT103/scene_01.jpg?v=20261231',
+      downloadUrl: './daily/vitrina/PT103/scene_01.jpg?v=20261231',
+      labelZh: '绿红蓝黄四色安全剪与地中海剪纸拼贴俯拍',
+      labelEn: '4-Color Safety Scissors & Coastal Paper Collage Flat-Lay',
+      labelEs: 'Vista cenital de collage veraniego y los 4 colores de PT103',
+    },
+    {
+      src: './daily/vitrina/PT103/detail_01.jpg?v=20261231',
+      downloadUrl: './daily/vitrina/PT103/detail_01.jpg?v=20261231',
+      labelZh: '不锈钢圆头安全刀尖与1-5cm刻度尺刃微距特写',
+      labelEn: 'Rounded Safety Tip & 1-5cm Etched Ruler Blade Macro',
+      labelEs: 'Macro punta redondeada de seguridad y regla grabada 1-5cm',
+    },
+  ],
 };
+
+const EXTRA_VITRINA_ITEMS: DailyVitrinaEntry[] = [
+  {
+    id: 'pb001',
+    rank: 32,
+    sku: 'PB001',
+    ean: '8435250900015',
+    catKey: 'paper',
+    packInfoZh: '小包 8 本/包 ｜ 整箱 24 本/箱',
+    packInfoEn: 'Inner Pack: 8 pcs ｜ Master Carton: 24 pcs',
+    packInfoEs: 'Pack: 8 uds ｜ Caja máster: 24 uds',
+    titleZh: 'Cervantes 硬壳金属环 4mm 方格本 Fº 80张 90g (PB001)',
+    titleEn: 'Cervantes Hardcover Folio 4x4mm Grid Notebook 80sh 90g (PB001)',
+    titleEs: 'Cuaderno Cervantes Tapa Dura Espiral Metálica Fº 4x4 80h 90g',
+    taglineZh: '全店销量榜第 #32 名 · 硬壳金属环 · 90g 加厚纸不透墨 · 8 色常备爆款',
+    taglineEn: 'Store Rank #32 Bestseller · Rigid Hardcover · 90gsm Thick Paper · 8 Vivid Colors',
+    taglineEs: 'Top #32 en ventas · Tapa dura · Papel extra 90g/m² · 8 colores surtidos',
+    highlightsZh: [
+      '西班牙学校标准 Folio 大开本（215×315mm），4×4mm 清晰蓝格，80 张 90g 加厚纸书写不透墨',
+      '加厚覆膜硬壳封面（Tapa Dura）配高强度黑色金属螺旋环，耐摔耐压一整学期不变形',
+      '8 色经典纯色陈列极出片，8 本/包、24 本/箱，百元店与传统书店开学季核心走量王牌',
+    ],
+    highlightsEn: [
+      'Spanish school standard Folio size (215x315mm), 80 sheets of 90gsm bleed-resistant 4x4mm grid paper',
+      'Rigid laminated hardcover (Tapa Dura) with durable black metal spiral coil',
+      '8 vibrant assorted colors · Wholesale pack 8 pcs/pack · 24 pcs/carton',
+    ],
+    highlightsEs: [
+      'Formato Folio escolar (215x315mm), 80 hojas de papel especial 90 gr/m² cuadrícula 4x4mm',
+      'Tapa dura plastificada de alta resistencia con espiral metálica negra',
+      '8 colores surtidos de gran rotación · 8 uds/pack · 24 uds/caja',
+    ],
+    heroImage: './daily/vitrina/PB001/hero_pack.jpg?v=20261231',
+    images: [
+      {
+        src: './daily/vitrina/PB001/hero_pack.jpg?v=20261231',
+        downloadUrl: './daily/vitrina/PB001/hero_pack.jpg?v=20261231',
+        labelZh: 'Cervantes PB001 硬壳金属环 8 色全系列阳光桌面首图',
+        labelEn: 'Cervantes PB001 Hardcover Folio 8-Color Lineup Studio Hero',
+        labelEs: 'Gama de 8 colores cuaderno tapa dura Cervantes PB001 Folio',
+      },
+      {
+        src: './daily/vitrina/PB001/model_ad.jpg?v=20261231',
+        downloadUrl: './daily/vitrina/PB001/model_ad.jpg?v=20261231',
+        labelZh: '西班牙晨光书房学生 4mm 方格本流畅书写实景',
+        labelEn: 'Sunlit Spanish Study Desk 4mm Grid Note-Taking Lifestyle',
+        labelEs: 'Estudiante tomando apuntes en cuadrícula 4mm Cervantes PB001',
+      },
+      {
+        src: './daily/vitrina/PB001/scene_01.jpg?v=20261231',
+        downloadUrl: './daily/vitrina/PB001/scene_01.jpg?v=20261231',
+        labelZh: '4×4mm 方格数理笔记与红蓝硬壳本桌面俯拍',
+        labelEn: '4x4mm Grid Math Notes & Hardcover Notebooks Flat-Lay',
+        labelEs: 'Vista cenital de apuntes en cuadrícula 4x4mm y tapas duras PB001',
+      },
+      {
+        src: './daily/vitrina/PB001/detail_01.jpg?v=20261231',
+        downloadUrl: './daily/vitrina/PB001/detail_01.jpg?v=20261231',
+        labelZh: '覆膜硬壳、黑色金属环与 90g 清晰方格纸微距特写',
+        labelEn: 'Rigid Hardcover, Black Metal Spiral & 90gsm 4mm Grid Paper Macro',
+        labelEs: 'Macro tapa dura, espiral metálica y papel 90g/m² sin traspaso',
+      },
+    ],
+    videos: [],
+    shareTextZh:
+      '西班牙书店开学季常年走量王牌 Cervantes PB001 硬壳金属环 Fº 大方格本，80 张 90g 加厚纸不透墨，8 色摆上货架非常亮眼。',
+    shareTextEn:
+      'Cervantes PB001 Hardcover Folio 4x4mm grid notebook (80 sheets, 90gsm) — a perennial back-to-school bestseller in 8 vivid colors.',
+    shareTextEs:
+      'Cuaderno escolar Cervantes PB001 tapa dura Folio 4x4mm (80 hojas 90g/m²) en 8 colores vivos, imprescindible de alta rotación.',
+  },
+];
 
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
   const local4Grid = LOCAL_4GRID_OVERRIDES[raw.sku];
@@ -2625,5 +2757,6 @@ const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: an
 
 export const DAILY_VITRINA_ITEMS: DailyVitrinaEntry[] = [
   FLAGSHIP_ITEMS.PP948,
+  ...EXTRA_VITRINA_ITEMS,
   ...generatedItems,
 ];
