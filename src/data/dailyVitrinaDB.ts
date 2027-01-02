@@ -1,4 +1,5 @@
 import top100Raw from './top100PromoDB.json';
+import kyrmaxSync from './kyrmaxMediaSync.json';
 
 export type VitrinaCategory = 'writing' | 'art' | 'office' | 'paper';
 
@@ -42,6 +43,7 @@ export interface DailyVitrinaEntry {
   heroImage: string;
   images: DailyVitrinaImage[];
   videos: DailyVitrinaVideo[];
+  kyrmaxVideoUrl?: { zh: string; es: string };
   shareTextZh: string;
   shareTextEn: string;
   shareTextEs: string;
@@ -2886,13 +2888,18 @@ const EXTRA_VITRINA_ITEMS: DailyVitrinaEntry[] = [
   },
 ];
 
+const kyrmaxOverrides = kyrmaxSync.overrides as Record<string, DailyVitrinaImage[]>;
+const kyrmaxVideoLinks = kyrmaxSync.videoLinks as Record<string, { zh: string; es: string }>;
+
 const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: any) => {
-  const local4Grid = LOCAL_4GRID_OVERRIDES[raw.sku];
+  const local4Grid = LOCAL_4GRID_OVERRIDES[raw.sku] || kyrmaxOverrides[raw.sku];
+  const kyrmaxVideoUrl = kyrmaxVideoLinks[raw.sku];
   if (FLAGSHIP_ITEMS[raw.sku]) {
     return {
       ...FLAGSHIP_ITEMS[raw.sku],
       rank: raw.rank,
       ...(local4Grid ? { heroImage: local4Grid[0].src, images: local4Grid } : {}),
+      ...(kyrmaxVideoUrl ? { kyrmaxVideoUrl } : {}),
     };
   }
   const catKey = detectCategory(raw.category || '', raw.subcat || '', raw.namees || '');
@@ -2919,17 +2926,17 @@ const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: an
     highlightsZh: [
       `西班牙终端门店高频复购 TOP200 第 #${raw.rank} 名`,
       `标准包装规格：${raw.packet} 件/包，${raw.box} 件/箱，适合百元店与文具店陈列`,
-      `官方高清图库与 720p 宣传短视频已云端就绪，支持一键转发推广`,
+      `高清四宫格商业视觉与宣传素材已就绪，支持一键转发推广`,
     ],
     highlightsEn: [
       `Ranked #${raw.rank} in Spain retail bestseller list`,
       `Wholesale packing: ${raw.packet} pcs/pack, ${raw.box} pcs/carton`,
-      `Cloud studio visual & 720p promo video ready for instant social sharing`,
+      `Studio 4-grid visuals & bilingual promo media ready for instant sharing`,
     ],
     highlightsEs: [
       `Top #${raw.rank} de ventas en tiendas y papelerías de España`,
       `Formato mayorista: ${raw.packet} uds/pack · ${raw.box} uds/caja`,
-      `Imagen promocional y vídeo 720p en la nube listos para compartir`,
+      `Galería de 4 fotos comerciales y material promocional listos para compartir`,
     ],
     heroImage: local4Grid ? local4Grid[0].src : imgUrl,
     images: local4Grid || [
@@ -2953,6 +2960,7 @@ const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: an
         tagEs: 'Vídeo Promo',
       },
     ],
+    ...(kyrmaxVideoUrl ? { kyrmaxVideoUrl } : {}),
     shareTextZh:
       `${raw.namecn}，型号 ${raw.sku}，西班牙门店常备高周转单品，品质稳定好走量，欢迎需要补货的老板随时咨询。`,
     shareTextEn:
@@ -2962,8 +2970,58 @@ const generatedItems: DailyVitrinaEntry[] = (top100Raw.items || []).map((raw: an
   };
 });
 
+const existingExtraSkus = new Set(EXTRA_VITRINA_ITEMS.map((x) => x.sku));
+const kyrmaxSyncedExtraItems: DailyVitrinaEntry[] = (kyrmaxSync.extraItems || [])
+  .filter((raw: any) => !existingExtraSkus.has(raw.sku))
+  .map((raw: any) => {
+    const catKey = detectCategory(raw.category || '', raw.subcat || '', raw.namees || '');
+    const kyrmaxVideoUrl = kyrmaxVideoLinks[raw.sku];
+    return {
+      id: raw.id || raw.sku.toLowerCase(),
+      rank: raw.rank || 120,
+      sku: raw.sku,
+      ean: raw.ean || '',
+      catKey,
+      packInfoZh: `小包 ${raw.packet} 件/包 ｜ 整箱 ${raw.box} 件/箱`,
+      packInfoEn: `Inner Pack: ${raw.packet} pcs ｜ Master Carton: ${raw.box} pcs`,
+      packInfoEs: `Pack: ${raw.packet} uds ｜ Caja máster: ${raw.box} uds`,
+      titleZh: raw.titleTheme || `${raw.namecn} (${raw.sku})`,
+      titleEn: `${raw.namees} (${raw.sku})`,
+      titleEs: raw.namees,
+      taglineZh: `KYRMAX 精选主推 · 四宫格地中海商业大片 + 双语宣传短片`,
+      taglineEn: `KYRMAX Featured Pick · 4-Grid Editorial Suite & Bilingual Promo Film`,
+      taglineEs: `Selección KYRMAX · Galería comercial 4 fotos + vídeo promocional bilingüe`,
+      highlightsZh: [
+        `KYRMAX 品牌素材库同步精选款（${raw.sku}），已配齐 4 张商业四宫格大片`,
+        `标准包装规格：${raw.packet} 件/包，${raw.box} 件/箱，适合百元店、书店与开学季陈列`,
+        `配套中西双语宣传短片已上线 kyrmax.de/media，支持一键下载与转发`,
+      ],
+      highlightsEn: [
+        `Synced from KYRMAX Media Hub (${raw.sku}) with full 4-grid commercial photography`,
+        `Wholesale packing: ${raw.packet} pcs/pack, ${raw.box} pcs/carton`,
+        `Bilingual promo film ready on kyrmax.de/media for instant sharing`,
+      ],
+      highlightsEs: [
+        `Sincronizado desde KYRMAX Media (${raw.sku}) con galería comercial de 4 fotos`,
+        `Formato mayorista: ${raw.packet} uds/pack · ${raw.box} uds/caja`,
+        `Vídeo promocional bilingüe listo en kyrmax.de/media para compartir con clientes`,
+      ],
+      heroImage: raw.images[0].src,
+      images: raw.images,
+      videos: [],
+      ...(kyrmaxVideoUrl ? { kyrmaxVideoUrl } : {}),
+      shareTextZh:
+        `${raw.titleTheme || raw.namecn}（型号 ${raw.sku}），高清四宫格与双语宣传短片已备齐，欢迎需要订货或看样的老板随时联系。`,
+      shareTextEn:
+        `${raw.namees} (${raw.sku}) — complete with 4-grid editorial visuals and bilingual promo film.`,
+      shareTextEs:
+        `${raw.namees} (${raw.sku}), disponible con galería de 4 fotos comerciales y vídeo promocional bilingüe.`,
+    };
+  });
+
 export const DAILY_VITRINA_ITEMS: DailyVitrinaEntry[] = [
   FLAGSHIP_ITEMS.PP948,
   ...EXTRA_VITRINA_ITEMS,
   ...generatedItems,
+  ...kyrmaxSyncedExtraItems,
 ];

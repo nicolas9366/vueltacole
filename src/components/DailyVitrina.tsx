@@ -521,6 +521,23 @@ export const DailyVitrina: React.FC<DailyVitrinaProps> = ({ lang, onNavigateHome
             </div>
           </div>
 
+          {/* KYRMAX Media Bilingual Short-Film CTA (synced from kyrmax.de/media) */}
+          {item.kyrmaxVideoUrl && (
+            <a
+              href={lang === 'zh' ? item.kyrmaxVideoUrl.zh : item.kyrmaxVideoUrl.es}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block bg-[#111827] hover:bg-[#1f2937] text-white rounded-3xl border-4 border-[#222] shadow-[6px_6px_0px_#f8d878] p-5 text-center font-black text-base md:text-lg transition-transform hover:-translate-y-0.5"
+            >
+              🎬{' '}
+              {lang === 'zh'
+                ? '观看中西双语宣传短片 · 一键下载与转发 ↗'
+                : lang === 'en'
+                  ? 'Watch Bilingual Promo Film (ES / ZH) · Download & Share ↗'
+                  : 'Ver vídeo promocional bilingüe · Descargar y compartir ↗'}
+            </a>
+          )}
+
           {/* Cloud Video Streaming Players (hidden until upgraded from legacy FFmpeg slideshows to Veo/motion videos) */}
           {false && item.videos.length > 0 && (
           <div className="bg-white rounded-3xl border-4 border-[#222] shadow-[6px_6px_0px_#222] p-6 md:p-8">
